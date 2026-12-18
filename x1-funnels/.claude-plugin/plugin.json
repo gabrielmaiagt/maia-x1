@@ -1,0 +1,9 @@
+{
+  "name": "x1-funnels",
+  "version": "0.1.0",
+  "description": "Playbook de funis X1 no WhatsApp (Leona/ZapData): oferta, preco, Pix/SPEI, validacao de comprovante com IA, entrega, upsell, criativos e lancamento. Use ao criar, clonar ou ajustar qualquer funil X1 / trafego direto.",
+  "author": {
+    "name": "Gabriel Maia"
+  },
+  "keywords": ["x1", "whatsapp", "funil", "leona", "zapdata", "trafego-direto", "pix", "spei"]
+}

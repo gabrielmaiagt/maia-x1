@@ -1,0 +1,13 @@
+{
+  "name": "maia-x1",
+  "owner": {
+    "name": "Gabriel Maia"
+  },
+  "plugins": [
+    {
+      "name": "x1-funnels",
+      "source": "./x1-funnels",
+      "description": "Metodologia completa de funis X1 no WhatsApp (Leona e ZapData): oferta, preco, Pix/SPEI, validacao de comprovante com IA, entrega, upsell, criativos e lancamento."
+    }
+  ]
+}
